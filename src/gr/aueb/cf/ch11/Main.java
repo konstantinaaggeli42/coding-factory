@@ -8,18 +8,21 @@ public class Main {
         Student student = new Student(3, "John", "Lock");   // Overloaded constructor
 
         Teacher teacher = new Teacher();
-        Student teacher2 = new Teacher(1, "Anna", "Smith");
+        Teacher teacher2 = new Teacher(1, "Anna", "Smith");
 
+        teacher2.setLastname("Snithou");
 
+        System.out.printf("Teacher2: id: %d, firstname: %s, lastname: %s\n", teacher2.getId(), teacher2.getFirstname(), teacher2.getLastname());
 
+        student.setLastname("Don");
 
         alice.setId(1);
         alice.setFirstname("Alice");
         alice.setLastname("Wonderland");
 
-        System.out.println("id: " + alice.getID());
-        System.out.println("firstname: " + alice.getFirstName());
-        System.out.println("lastname: " + alice.getLastName());
+        System.out.println("id: " + alice.getId());
+        System.out.println("firstname: " + alice.getFirstname());
+        System.out.println("lastname: " + alice.getLastname());
 
     }
 }

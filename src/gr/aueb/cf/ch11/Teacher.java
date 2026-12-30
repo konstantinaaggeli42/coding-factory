@@ -9,6 +9,7 @@ public class Teacher {
     private String firstname ;
     private String lastname;
 
+    //Default Constructor
     public Teacher(){
 
     }
