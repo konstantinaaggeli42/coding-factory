@@ -8,7 +8,7 @@ public class Customer {
     private long id;
     private String firstname;
     private String lastname;
-    private String taxnumber;
+    private String taxNumber;
     private String phoneNumber;
     private String region;
     private String prefecture;
@@ -22,7 +22,7 @@ public class Customer {
         this.id = id;
         this.firstname = firstname;
         this.lastname = lastname;
-        this.taxnumber = taxNumber;
+        this.taxNumber = taxNumber;
         this.phoneNumber = phoneNumber;
         this.region = region;
         this.prefecture = prefecture;
@@ -57,11 +57,11 @@ public class Customer {
     }
 
     public String getTaxnumber() {
-        return taxnumber;
+        return taxNumber;
     }
 
     public void setTaxnumber(String taxnumber) {
-        this.taxnumber = taxnumber;
+        this.taxNumber = taxnumber;
     }
 
     public String getPhoneNumber() {
